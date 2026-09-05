@@ -135,6 +135,10 @@ export const Footer = () => {
               <Link href="#" className="hover:text-zinc-400">Term of service</Link>
               <Link href="#" className="hover:text-zinc-400">Privacy Policy</Link>
             </div>
+              {/* Built by */}
+            <div className="flex gap-8 text-sm text-zinc-600">
+              Built with care by <a href="https://mangosoftwares.co.za" target=_blank>Mango Softwares</a>
+            </div>
           </div>
         </div>
       </footer>
